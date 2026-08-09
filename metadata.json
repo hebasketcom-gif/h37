@@ -1,0 +1,8 @@
+{
+  "name": "Dr. Vama Mehta - Dental Surgeon Portfolio",
+  "description": "Premium personal portfolio for Dr. Vama Mehta, Gold Medalist Dental Surgeon specializing in Oral Medicine, Radiology, and General Surgery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

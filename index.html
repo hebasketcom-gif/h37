@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Official personal portfolio of Dr. Vama Mehta — Dental Surgeon, Gold Medalist in Oral Medicine & Radiology and General Surgery." />
+  <title>Dr. Vama Mehta | Dental Surgeon & Gold Medalist</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator Bar -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Mobile Overlay -->
+  <div id="mobile-overlay" class="mobile-menu-overlay" aria-hidden="true"></div>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-menu" class="mobile-menu" aria-label="Mobile Navigation">
+    <nav class="mobile-nav-links" id="mobile-nav-links">
+      <a href="#home" class="mobile-nav-link" id="mob-link-home">Home</a>
+      <a href="#about" class="mobile-nav-link" id="mob-link-about">About</a>
+      <a href="#expertise" class="mobile-nav-link" id="mob-link-expertise">Expertise</a>
+      <a href="#achievements" class="mobile-nav-link" id="mob-link-achievements">Achievements</a>
+      <a href="#philosophy" class="mobile-nav-link" id="mob-link-philosophy">Philosophy</a>
+      <a href="#contact" class="mobile-nav-link" id="mob-link-contact">Contact</a>
+    </nav>
+  </div>
+
+  <!-- Header & Sticky Navbar -->
+  <header id="navbar" class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" id="brand-logo-link">
+        <span class="brand-name">Dr. Vama Mehta</span>
+        <span class="brand-badge">Gold Medalist 🥇</span>
+      </a>
+
+      <!-- Desktop Links -->
+      <nav class="nav-links" id="desktop-nav">
+        <a href="#home" class="nav-link active" id="nav-link-home">Home</a>
+        <a href="#about" class="nav-link" id="nav-link-about">About</a>
+        <a href="#expertise" class="nav-link" id="nav-link-expertise">Expertise</a>
+        <a href="#achievements" class="nav-link" id="nav-link-achievements">Achievements</a>
+        <a href="#philosophy" class="nav-link" id="nav-link-philosophy">Philosophy</a>
+        <a href="#contact" class="nav-link" id="nav-link-contact">Contact</a>
+      </nav>
+
+      <!-- Hamburger Button -->
+      <button id="mobile-toggle" class="mobile-toggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          
+          <!-- Left Column Content -->
+          <div class="hero-content">
+            <div class="hero-tag reveal reveal-up" id="hero-tag-badge">
+              <span class="hero-tag-dot"></span>
+              PRECISION • CARE • CONFIDENCE
+            </div>
+
+            <h1 class="hero-name reveal reveal-up" id="hero-title" data-delay="100">
+              Dr. Vama Mehta
+            </h1>
+
+            <h2 class="hero-headline reveal reveal-up" id="hero-headline-text" data-delay="150">
+              Dental Surgeon. Gold Medalist. Smile Transformation.
+            </h2>
+
+            <p class="hero-subtext reveal reveal-up" id="hero-subtext-paragraph" data-delay="200">
+              Dental Surgeon | Gold Medalist | Oral Medicine & Radiology | General Surgery
+            </p>
+
+            <p class="about-paragraph reveal reveal-up" id="hero-intro-paragraph" data-delay="250" style="margin-bottom: 2rem;">
+              Dedicated to clinical excellence, surgical precision, and evidence-based diagnostic care. Combining double gold-medal distinctions with a commitment to transforming patient smiles.
+            </p>
+
+            <!-- Hero Badges -->
+            <div class="hero-badges reveal reveal-up" id="hero-badges-container" data-delay="300">
+              <div class="hero-badge-item" id="hero-badge-1">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                Gold Medalist: Oral Medicine & Radiology
+              </div>
+              <div class="hero-badge-item" id="hero-badge-2">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                Gold Medalist: General Surgery
+              </div>
+            </div>
+
+            <!-- Hero Action Buttons -->
+            <div class="hero-cta-group reveal reveal-up" id="hero-cta-container" data-delay="350">
+              <a href="#expertise" class="btn-primary" id="btn-explore-expertise">
+                Explore Expertise
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+              <a href="#achievements" class="btn-secondary" id="btn-academic-honors">
+                Academic Honors
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column Image Frame -->
+          <div class="hero-image-wrapper reveal reveal-scale" id="hero-image-wrapper" data-delay="200">
+            <div class="hero-image-container" id="hero-profile-container">
+              <div class="hero-deco-ring" aria-hidden="true"></div>
+              <div class="hero-image-inner" id="hero-image-frame">
+                <img 
+                  src="https://media.licdn.com/dms/image/v2/D4E03AQGuTtZEUsbGCA/profile-displayphoto-crop_800_800/B4EZrFYEG_GoAI-/0/1764248013679?e=1787788800&v=beta&t=EOXDwT2oEc_78illzeIJTU5LJkvC7ZOPG55ELCQ8QVw" 
+                  alt="Dr. Vama Mehta - Dental Surgeon & Gold Medalist" 
+                  referrerpolicy="no-referrer"
+                  id="hero-profile-img"
+                  loading="eager"
+                />
+              </div>
+
+              <!-- Floating Distinction Badge -->
+              <div class="hero-floating-badge" id="hero-floating-badge">
+                <div class="hero-floating-icon">🥇</div>
+                <div class="hero-floating-text">
+                  <span class="hero-floating-title">Dual Gold Medalist</span>
+                  <span class="hero-floating-sub">Oral Medicine & Surgery</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section-padding about-section">
+      <div class="container">
+        <div class="about-grid">
+          
+          <!-- Column 1: Narrative Summary -->
+          <div class="about-content">
+            <span class="section-label reveal reveal-up" id="about-label">Background</span>
+            <h2 class="section-title reveal reveal-up" id="about-title" data-delay="100">
+              About Dr. Vama Mehta
+            </h2>
+
+            <p class="about-paragraph reveal reveal-up" id="about-p1" data-delay="150">
+              Dr. Vama Mehta is an accomplished Dental Surgeon celebrated for outstanding academic merit and clinical precision. Having achieved Gold Medalist honors in both <strong>Oral Medicine & Radiology</strong> and <strong>General Surgery</strong>, Dr. Mehta represents the highest standard of modern oral healthcare.
+            </p>
+
+            <p class="about-paragraph reveal reveal-up" id="about-p2" data-delay="200">
+              With a deep-rooted passion for transforming smiles, her professional focus brings together comprehensive surgical expertise and diagnostic imaging accuracy, delivering patient care built on trust, safety, and functional aesthetic harmony.
+            </p>
+
+            <div class="about-highlights reveal reveal-up" id="about-highlights-grid" data-delay="250">
+              <div class="about-card" id="about-card-1">
+                <h3 class="about-card-title">Oral Medicine</h3>
+                <p class="about-card-desc">Advanced diagnostic evaluation and non-surgical management of oral conditions.</p>
+              </div>
+
+              <div class="about-card" id="about-card-2">
+                <h3 class="about-card-title">General Surgery</h3>
+                <p class="about-card-desc">Honored with top academic gold medal distinction in general surgical procedures.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2: Visual Card -->
+          <div class="about-visual-card reveal reveal-right" id="about-visual-card" data-delay="200">
+            <blockquote class="about-quote" id="about-quote-block">
+              "Excellence in dentistry requires an unwavering commitment to diagnostic precision, surgical skill, and genuine care."
+            </blockquote>
+
+            <div class="about-credential-list" id="about-credentials-container">
+              <div class="credential-item" id="cred-item-1">
+                <div class="credential-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <span class="credential-text">Dental Surgeon</span>
+              </div>
+
+              <div class="credential-item" id="cred-item-2">
+                <div class="credential-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <span class="credential-text">Gold Medalist — Oral Medicine & Radiology 🥇</span>
+              </div>
+
+              <div class="credential-item" id="cred-item-3">
+                <div class="credential-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <span class="credential-text">Gold Medalist — General Surgery 🥇</span>
+              </div>
+
+              <div class="credential-item" id="cred-item-4">
+                <div class="credential-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </div>
+                <span class="credential-text">Transforming Smiles With Artistry & Care</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- EXPERTISE SECTION -->
+    <section id="expertise" class="section-padding">
+      <div class="container">
+        <div style="text-align: center; max-width: 680px; margin: 0 auto;">
+          <span class="section-label reveal reveal-up" id="expertise-label">Specializations</span>
+          <h2 class="section-title reveal reveal-up" id="expertise-title" data-delay="100">
+            Areas of Expertise
+          </h2>
+          <p class="section-subtitle reveal reveal-up" id="expertise-subtitle" data-delay="150" style="margin: 0 auto;">
+            Bridging rigorous academic surgical foundations with patient-focused oral healthcare and smile aesthetics.
+          </p>
+        </div>
+
+        <div class="expertise-grid" id="expertise-cards-grid">
+
+          <!-- Card 01 -->
+          <article class="expertise-card reveal reveal-up" id="expertise-card-1" data-delay="200">
+            <div>
+              <div class="expertise-header">
+                <div class="expertise-icon-box" id="exp-icon-1">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><path d="M12 18v-6"/><path d="M9 15h6"/></svg>
+                </div>
+                <span class="expertise-num">01</span>
+              </div>
+              <h3 class="expertise-title">Dental Surgery</h3>
+              <p class="expertise-desc">
+                Clinical dental surgical procedures executed with meticulous precision, safety, and commitment to optimal patient outcomes.
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 02 -->
+          <article class="expertise-card reveal reveal-up" id="expertise-card-2" data-delay="250">
+            <div>
+              <div class="expertise-header">
+                <div class="expertise-icon-box" id="exp-icon-2">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v8"/><path d="M8 12h8"/></svg>
+                </div>
+                <span class="expertise-num">02</span>
+              </div>
+              <h3 class="expertise-title">Oral Medicine & Radiology</h3>
+              <p class="expertise-desc">
+                Recognized with top Gold Medal honors for diagnostic imaging interpretation and management of complex oral conditions.
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 03 -->
+          <article class="expertise-card reveal reveal-up" id="expertise-card-3" data-delay="300">
+            <div>
+              <div class="expertise-header">
+                <div class="expertise-icon-box" id="exp-icon-3">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+                </div>
+                <span class="expertise-num">03</span>
+              </div>
+              <h3 class="expertise-title">General Surgery</h3>
+              <p class="expertise-desc">
+                Distinguished with top academic Gold Medal recognition in general surgical knowledge, technique, and operative care.
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 04 -->
+          <article class="expertise-card reveal reveal-up" id="expertise-card-4" data-delay="350">
+            <div>
+              <div class="expertise-header">
+                <div class="expertise-icon-box" id="exp-icon-4">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                </div>
+                <span class="expertise-num">04</span>
+              </div>
+              <h3 class="expertise-title">Smile Transformation</h3>
+              <p class="expertise-desc">
+                Dedicated to restoring patient confidence and aesthetic harmony through individual-focused oral health planning.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ACHIEVEMENTS SECTION -->
+    <section id="achievements" class="section-padding achievements-section">
+      <div class="container">
+        <div style="text-align: center; max-width: 680px; margin: 0 auto;">
+          <span class="section-label reveal reveal-up" id="achievements-label">Honors & Distinctions</span>
+          <h2 class="section-title reveal reveal-up" id="achievements-title" data-delay="100">
+            Academic Excellence
+          </h2>
+          <p class="section-subtitle reveal reveal-up" id="achievements-subtitle" data-delay="150" style="margin: 0 auto;">
+            Recognizing dual gold-medal achievement awarded for exemplary performance and mastery in medical & dental disciplines.
+          </p>
+        </div>
+
+        <div class="achievements-container" id="achievements-container">
+
+          <!-- Achievement 1 -->
+          <div class="achievement-card reveal reveal-left" id="achievement-card-1" data-delay="200">
+            <div class="achievement-medal-badge">
+              <span>🥇</span> First Rank Academic Honor
+            </div>
+            <h3 class="achievement-title">
+              Gold Medalist — Oral Medicine & Radiology
+            </h3>
+            <p class="achievement-desc">
+              Awarded the prestigious Gold Medal for highest academic standing and clinical performance in Oral Medicine & Radiology, reflecting profound diagnostic insight and radiographic imaging competence.
+            </p>
+            <span class="achievement-watermark">OMR</span>
+          </div>
+
+          <!-- Achievement 2 -->
+          <div class="achievement-card reveal reveal-right" id="achievement-card-2" data-delay="300">
+            <div class="achievement-medal-badge">
+              <span>🥇</span> First Rank Academic Honor
+            </div>
+            <h3 class="achievement-title">
+              Gold Medalist — General Surgery
+            </h3>
+            <p class="achievement-desc">
+              Honored with the Gold Medal in General Surgery for exceptional proficiency, operative competence, and mastery of surgical principles within medical science.
+            </p>
+            <span class="achievement-watermark">GS</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- PHILOSOPHY SECTION -->
+    <section id="philosophy" class="section-padding">
+      <div class="container">
+        <div class="philosophy-grid">
+
+          <!-- Left Column -->
+          <div class="philosophy-left">
+            <span class="section-label reveal reveal-up" id="philosophy-label">Core Philosophy</span>
+            <h2 class="section-title reveal reveal-up" id="philosophy-title" data-delay="100">
+              Transforming Smiles With Precision
+            </h2>
+
+            <div class="philosophy-quote-box reveal reveal-up" id="philosophy-quote-box" data-delay="150">
+              <p class="philosophy-quote-text">
+                "Every patient deserves individual attention, evidence-based diagnostic clarity, and surgical excellence."
+              </p>
+            </div>
+
+            <p class="about-paragraph reveal reveal-up" id="philosophy-paragraph" data-delay="200">
+              Dr. Vama Mehta's approach centers on blending clinical precision with compassionate patient care. By placing diagnostic clarity and patient safety at the core of practice, every smile transformation is built upon a solid foundation of oral health.
+            </p>
+          </div>
+
+          <!-- Right Column Pillars -->
+          <div class="philosophy-pillars" id="philosophy-pillars-grid">
+            
+            <div class="pillar-item reveal reveal-up" id="pillar-1" data-delay="150">
+              <h3 class="pillar-title">Diagnostic Precision</h3>
+              <p class="pillar-desc">
+                Utilizing advanced oral radiology and medical imaging insights to identify and evaluate oral health needs accurately.
+              </p>
+            </div>
+
+            <div class="pillar-item reveal reveal-up" id="pillar-2" data-delay="200">
+              <h3 class="pillar-title">Surgical Mastery</h3>
+              <p class="pillar-desc">
+                Applying gold-medal surgical principles to ensure gentle, precise, and highly efficient operative care.
+              </p>
+            </div>
+
+            <div class="pillar-item reveal reveal-up" id="pillar-3" data-delay="250">
+              <h3 class="pillar-title">Patient Comfort</h3>
+              <p class="pillar-desc">
+                Prioritizing patient trust, clear communication, and a comforting environment throughout every consultation.
+              </p>
+            </div>
+
+            <div class="pillar-item reveal reveal-up" id="pillar-4" data-delay="300">
+              <h3 class="pillar-title">Aesthetic Harmony</h3>
+              <p class="pillar-desc">
+                Restoring natural smile beauty and oral function with refined artistic balance and clinical integrity.
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- VISUAL FEATURE BANNER -->
+    <section class="visual-banner-section" id="visual-banner">
+      <div class="visual-banner-bg" aria-hidden="true"></div>
+      <div class="container" style="position: relative; z-index: 2;">
+        <h2 class="visual-banner-title reveal reveal-scale" id="banner-quote-text">
+          "Every Smile Tells a Story."
+        </h2>
+        <div class="visual-banner-divider reveal reveal-scale" data-delay="100"></div>
+        <p class="visual-banner-sub reveal reveal-up" id="banner-subtext" data-delay="200">
+          Precision • Care • Confidence
+        </p>
+      </div>
+    </section>
+
+
+    <!-- PROFESSIONAL IDENTITY SECTION -->
+    <section class="section-padding identity-section" id="identity">
+      <div class="container">
+        <div class="identity-box reveal reveal-up" id="identity-card-box">
+          
+          <h2 class="identity-name" id="identity-doctor-name">
+            DR. VAMA MEHTA
+          </h2>
+
+          <div class="identity-tags" id="identity-tags-container">
+            <span class="identity-tag-pill" id="id-tag-1">Dental Surgeon</span>
+            <span class="identity-tag-pill" id="id-tag-2">Gold Medalist 🥇</span>
+            <span class="identity-tag-pill" id="id-tag-3">Oral Medicine & Radiology</span>
+            <span class="identity-tag-pill" id="id-tag-4">General Surgery</span>
+          </div>
+
+          <p class="identity-motto" id="identity-motto-text">
+            Transforming Smiles Through Clinical Excellence
+          </p>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section-padding contact-section">
+      <div class="container">
+        <div style="text-align: center; max-width: 680px; margin: 0 auto 2.5rem;">
+          <span class="section-label reveal reveal-up" id="contact-label">Get In Touch</span>
+          <h2 class="section-title reveal reveal-up" id="contact-title" data-delay="100">
+            Connect With Dr. Vama Mehta
+          </h2>
+          <p class="section-subtitle reveal reveal-up" id="contact-subtitle" data-delay="150" style="margin: 0 auto;">
+            Professional consultations, academic inquiries, and clinical collaborations.
+          </p>
+        </div>
+
+        <div class="contact-card reveal reveal-scale" id="contact-card" data-delay="200">
+          <div class="contact-icon-large" id="contact-badge-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+
+          <h3 class="font-serif" style="font-size: 1.8rem; margin-bottom: 0.75rem;" id="contact-doctor-title">
+            Dr. Vama Mehta
+          </h3>
+
+          <p class="contact-desc" id="contact-closing-desc">
+            For academic inquiries, surgical consultations, and professional collaborations in Oral Medicine, Radiology, and Dental Surgery.
+          </p>
+
+          <!-- Verified Summary Details -->
+          <div class="contact-summary-box" id="contact-summary-box">
+            <div class="contact-summary-row" id="summary-row-1">
+              <span class="contact-summary-label">Specialization</span>
+              <span class="contact-summary-value">Dental Surgery & Oral Medicine</span>
+            </div>
+            <div class="contact-summary-row" id="summary-row-2">
+              <span class="contact-summary-label">Academic Honors</span>
+              <span class="contact-summary-value">Gold Medalist (Oral Med & Radiology) 🥇</span>
+            </div>
+            <div class="contact-summary-row" id="summary-row-3">
+              <span class="contact-summary-label">Surgical Recognition</span>
+              <span class="contact-summary-value">Gold Medalist (General Surgery) 🥇</span>
+            </div>
+            <div class="contact-summary-row" id="summary-row-4">
+              <span class="contact-summary-label">Focus</span>
+              <span class="contact-summary-value">Transforming Patient Smiles</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="container footer-container">
+      <div class="footer-brand" id="footer-brand-name">Dr. Vama Mehta</div>
+      <p class="footer-rights" id="footer-copyright-text">
+        © 2026 Dr. Vama Mehta. All rights reserved.
+      </p>
+      <p class="footer-tagline" id="footer-tagline-text">
+        Designed with precision for a modern professional presence.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Script Import -->
+  <script type="module" src="./script.js"></script>
+</body>
+</html>
